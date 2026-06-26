@@ -1,0 +1,25 @@
+:root {
+  --color-bg: #ffffff;
+  --color-text: #0d0d0d;
+  --font-display: 'Awesome Serif', Georgia, 'Times New Roman', serif;
+  --font-body: 'Neue Montreal', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+/* HERO ENTRANCE ANIMATIONS */
+.hero-content {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 700ms ease-out, transform 700ms ease-out;
+}
+
+.hero-buttons {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 700ms ease-out 150ms, transform 700ms ease-out 150ms;
+}
+
+.hero-content.is-visible,
+.hero-buttons.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
