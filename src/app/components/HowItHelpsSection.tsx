@@ -111,7 +111,7 @@ export function HowItHelpsSection() {
 
         {/* Animated wave with milestones - Mobile */}
         <div ref={mobileContainerRef} className="block md:hidden relative h-[1000px] mb-12 w-full max-w-sm mx-auto">
-          <svg viewBox="0 0 400 1200" className="w-full h-full" style={{ overflow: 'visible' }}>
+          <svg viewBox="0 0 400 1200" preserveAspectRatio="none" className="w-full h-full" style={{ overflow: 'visible' }}>
             <motion.path
               d={mobileWavePath}
               fill="none"

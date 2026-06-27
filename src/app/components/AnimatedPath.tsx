@@ -7,6 +7,7 @@ interface AnimatedPathProps {
   strokeColor?: string;
   strokeWidth?: number;
   className?: string;
+  preserveAspectRatio?: string;
 }
 
 export function AnimatedPath({
@@ -15,6 +16,7 @@ export function AnimatedPath({
   strokeColor = '#0d0d0d',
   strokeWidth = 2,
   className = '',
+  preserveAspectRatio,
 }: AnimatedPathProps) {
   const containerRef = useRef<HTMLDivElement>(null);
 
@@ -33,6 +35,7 @@ export function AnimatedPath({
     <div ref={containerRef} className={className}>
       <svg
         viewBox={viewBox}
+        preserveAspectRatio={preserveAspectRatio}
         className="w-full h-full"
         style={{ overflow: 'visible' }}
       >

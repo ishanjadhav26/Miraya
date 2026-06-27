@@ -27,9 +27,9 @@ export function HeartbreakSection() {
   const pathData =
     'M 46 -320 C 260 -160, 560 -40, 400 0 C 200 50, 100 150, 250 250 C 400 350, 900 400, 750 550 C 600 700, 100 750, 250 850 C 400 950, 900 1000, 750 1100 C 600 1150, 500 1150, 500 1200';
 
-  // Mobile Path - Squished horizontally to fit narrow screens
+  // Mobile Path - Squished horizontally to fit narrow screens but perfectly smooth
   const mobilePathData =
-    'M 20 -320 C 100 -160, 220 -40, 160 0 C 80 50, 40 150, 100 250 C 160 350, 360 400, 300 550 C 240 700, 40 750, 100 850 C 160 950, 360 1000, 300 1100 C 240 1150, 200 1150, 200 1200';
+    'M 20 -320 C 100 -160, 220 -40, 160 0 S 40 150, 100 250 S 360 400, 300 550 S 40 750, 100 850 S 360 1000, 300 1100 S 200 1150, 200 1200';
 
   const desktopCards = [
     { text: 'Your thoughts loop', image: thoughtsLoopImage, top: '18%', left: '20%', rotate: -3, delay: 0.1 },
@@ -110,6 +110,7 @@ export function HeartbreakSection() {
           <AnimatedPath
             pathData={mobilePathData}
             viewBox="0 0 400 1200"
+            preserveAspectRatio="none"
             strokeColor="#0d0d0d"
             strokeWidth={10}
             className="absolute inset-0 w-full h-full"
