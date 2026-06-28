@@ -27,9 +27,9 @@ export function HeartbreakSection() {
   const pathData =
     'M 46 -320 C 260 -160, 560 -40, 400 0 C 200 50, 100 150, 250 250 C 400 350, 900 400, 750 550 C 600 700, 100 750, 250 850 C 400 950, 900 1000, 750 1100 C 600 1150, 500 1150, 500 1200';
 
-  // Mobile Path - Redesigned to weave smoothly around the cards without overlapping
+  // Mobile Path - Redesigned to weave smoothly around the cards and align perfectly with Hero spiral offset
   const mobilePathData =
-    'M 200 -50 C 30 -50, 30 80, 30 180 C 30 280, 370 380, 370 480 C 370 580, 30 680, 30 780 C 30 880, 370 980, 370 1080 C 370 1180, 200 1200, 200 1250';
+    'M 160 -77 C 160 0, 30 80, 30 180 C 30 280, 370 380, 370 480 C 370 580, 30 680, 30 780 C 30 880, 370 980, 370 1080 C 370 1180, 200 1200, 200 1250';
 
   const desktopCards = [
     { text: 'Your thoughts loop', image: thoughtsLoopImage, top: '18%', left: '20%', rotate: -3, delay: 0.1 },

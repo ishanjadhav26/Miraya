@@ -26,7 +26,7 @@ export function HeroSection() {
         <img
           src="/assets/figure1.png"
           alt="A quiet figure standing inside the spiral"
-          style={{ width: '100%', height: '100%', objectFit: 'contain' }}
+          className="w-full h-full object-cover md:object-contain"
         />
       </div>
 

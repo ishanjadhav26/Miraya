@@ -2,7 +2,8 @@ import React from 'react';
 
 export default function AnimatedSpiral() {
   return (
-    <div className="absolute top-1/2 left-1/2 z-0 w-[150vw] h-[100vh] -translate-x-[50%] -translate-y-[65%] md:w-[110vw] md:h-[110vh] md:-translate-x-[calc(50%+40px)] md:-translate-y-1/2">
+    <div className="absolute top-1/2 left-1/2 z-0 w-[110vw] h-[110vh]"
+         style={{ transform: 'translate(calc(-50% - 40px), -50%)' }}>
       <svg
         width="100%"
         height="100%"
