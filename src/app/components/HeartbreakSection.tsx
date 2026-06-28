@@ -27,9 +27,9 @@ export function HeartbreakSection() {
   const pathData =
     'M 46 -320 C 260 -160, 560 -40, 400 0 C 200 50, 100 150, 250 250 C 400 350, 900 400, 750 550 C 600 700, 100 750, 250 850 C 400 950, 900 1000, 750 1100 C 600 1150, 500 1150, 500 1200';
 
-  // Mobile Path - Squished horizontally to fit narrow screens but perfectly smooth
+  // Mobile Path - Redesigned to weave smoothly around the cards without overlapping
   const mobilePathData =
-    'M 20 -320 C 100 -160, 220 -40, 160 0 S 40 150, 100 250 S 360 400, 300 550 S 40 750, 100 850 S 360 1000, 300 1100 S 200 1150, 200 1200';
+    'M 200 -50 C 30 -50, 30 80, 30 180 C 30 280, 370 380, 370 480 C 370 580, 30 680, 30 780 C 30 880, 370 980, 370 1080 C 370 1180, 200 1200, 200 1250';
 
   const desktopCards = [
     { text: 'Your thoughts loop', image: thoughtsLoopImage, top: '18%', left: '20%', rotate: -3, delay: 0.1 },
@@ -39,10 +39,10 @@ export function HeartbreakSection() {
   ];
 
   const mobileCards = [
-    { text: 'Your thoughts loop', image: thoughtsLoopImage, top: '15%', left: '48%', rotate: -2, delay: 0.1 },
-    { text: 'Your emotions spike', image: emotionsSpikeImage, top: '40%', left: '52%', rotate: 2, delay: 0.3 },
-    { text: 'Your future starts feeling unclear', image: futureUnclearImage, top: '65%', left: '48%', rotate: -2, delay: 0.5 },
-    { text: 'Your self trust weakens', image: selfTrustImage, top: '90%', left: '52%', rotate: 2, delay: 0.7 },
+    { text: 'Your thoughts loop', image: thoughtsLoopImage, top: '15%', left: '60%', rotate: -2, delay: 0.1 },
+    { text: 'Your emotions spike', image: emotionsSpikeImage, top: '40%', left: '40%', rotate: 2, delay: 0.3 },
+    { text: 'Your future starts feeling unclear', image: futureUnclearImage, top: '65%', left: '60%', rotate: -2, delay: 0.5 },
+    { text: 'Your self trust weakens', image: selfTrustImage, top: '90%', left: '40%', rotate: 2, delay: 0.7 },
   ];
 
   return (
